@@ -5,7 +5,7 @@ const projects = [
     category: "DJANGO WEB APPLICATION",
     description: "A digital library platform for students and teachers to explore books, manage accounts and handle borrowing activities.",
     technologies: ["Python", "Django", "HTML", "CSS", "SQLite"],
-    image: "bloodtest-home.png",
+    image: "library-home.png",
     demo: "https://digital-library-management-system-f5kh.onrender.com", // Paste your deployed project URL here
     github: "https://github.com/76-sakshi/Digital-Library-Management-System" // Paste your GitHub repository URL here
   },
@@ -14,7 +14,7 @@ const projects = [
     category: "DJANGO WEB APPLICATION",
     description: "A web application designed to manage patient details, blood test appointments and medical report workflows.",
     technologies: ["Python", "Django", "HTML", "CSS", "MySQL"],
-    image: "library-home.png",
+    image: "bloodtest-home.png",
     demo: "https://bloodtest-management-system.onrender.com/",
     github: "https://github.com/76-sakshi/bloodtest-management-system"
   },
